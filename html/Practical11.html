@@ -1,0 +1,53 @@
+Experiment No.11.
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+Program:
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Styling Demo</title>
+
+<!-- Internal CSS -->
+<style>
+body {
+background-color: #f2f4f8;
+font-family: Arial, sans-serif;
+}
+
+h2 {
+color: blue;
+text-align: center;
+}
+
+.box {
+background-color: white;
+padding: 20px;
+margin: 20px;
+border-radius: 10px;
+}
+
+#info {
+color: green;
+font-size: 18px;
+}
+</style>
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 style="color: red; text-align: center;">
+Welcome to CSS
+</h1>
+
+<div class="box">
+<h2>CSS Styling Methods</h2>
+
+<p id="info">This paragraph uses ID selector.</p>
+<p>This webpage demonstrates CSS selectors,
+colors, units and typography.</p>
+<p class="external">This text uses external CSS.</p>
+</div>
+</body>
+</html>

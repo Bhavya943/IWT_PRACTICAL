@@ -1,0 +1,55 @@
+Experiment No. 7.
+Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+Program:
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<body>
+
+<h1>Student Registration Portal</h1>
+<form>
+
+<label>Student Name:</label>
+<input type="text" name="name" placeholder="Enter Name">
+<br><br>
+<label>Email:</label>
+<input type="email" name="email" placeholder="Enter Email">
+<br><br>
+<label>Password:</label>
+<input type="password" name="password" placeholder="Enter Password">
+<br><br>
+<label>Gender:</label>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+<br><br>
+
+<label>Hobbies:</label>
+<input type="checkbox" name="hobby" value="Sports"> Sports
+<input type="checkbox" name="hobby" value="Music"> Music
+<input type="checkbox" name="hobby" value="Reading"> Reading
+<br><br>
+
+<label>Select Course:</label>
+<select name="course">
+<option>Select Course</option>
+<option>B.Tech CSE</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>MBA</option>
+</select>
+<br><br>
+
+<label>Address:</label>
+<br>
+<textarea name="address" rows="4" cols="30"
+placeholder="Enter Address"></textarea>
+<br><br>
+
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+</form>
+</body>
+</html>
