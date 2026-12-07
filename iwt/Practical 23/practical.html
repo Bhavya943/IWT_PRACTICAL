@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A responsive personal website created using HTML and CSS.">
+<title>My Updated Website</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #f2f6ff;
+color: #222;
+line-height: 1.6;
+}
+
+header {
+background: #243b67;
+color: white;
+text-align: center;
+padding: 30px;
+}
+
+nav {
+background: #172747;
+padding: 15px;
+text-align: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+main {
+padding: 40px 20px;
+text-align: center;
+}
+
+.card {
+background: white;
+padding: 30px;
+margin: 20px auto;
+max-width: 600px;
+border-radius: 10px;
+box-shadow: 0 3px 10px #ccc;
+}
+
+button {
+background: #243b67;
+color: white;
+padding: 12px 25px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+outline: 3px solid orange;
+outline-offset: 4px;
+}
+
+footer {
+background: #243b67;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+@media (max-width: 600px) {
+header {
+padding: 20px 10px;
+}
+
+nav a {
+display: inline-block;
+margin: 5px;
+}
+
+main {
+padding: 20px 10px;
+}
+
+.card {
+padding: 20px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to My Updated Website</h1>
+<p>Website Maintenance and Optimization</p>
+</header>
+
+<nav aria-label="Main navigation">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main id="home">
+<section class="card" id="about">
+<h2>About My Website</h2>
+<p>
+This website is updated using HTML, CSS and JavaScript.
+It is responsive and accessible on different devices.
+</p>
+<br>
+<button onclick="showMessage()">
+Click Here
+</button>
+<p id="message" aria-live="polite"></p>
+</section>
+</main>
+
+<footer id="contact">
+<p>Created by Bhavya | 2026</p>
+<p>Thank you for visiting!</p>
+</footer>
+
+<script>
+function showMessage() {
+document.getElementById("message").textContent =
+"Website is working successfully!";
+}
+</script>
+</body>
+</html>

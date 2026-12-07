@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes and Elements</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f2f2f2;
+}
+
+h1::after {
+    content: " ★";
+    color: orange;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.card::before {
+    content: "STUDENT PROFILE";
+    color: blue;
+    font-weight: bold;
+}
+
+p:hover {
+    color: red;
+}
+
+p:nth-child(2) {
+    color: green;
+}
+
+button {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+.card::after {
+    content: "Thank You!";
+    color: purple;
+}
+</style>
+</head>
+<body>
+
+<h1>My Profile</h1>
+
+<div class="card">
+    <p>Name: Bhavya</p>
+    <p>Course: B.Tech CSE</p>
+    <p>University: Chitkara University</p>
+    <button>Submit</button>
+</div>
+
+</body>
+</html>
